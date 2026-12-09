@@ -1,0 +1,1004 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UNITECH HUB | TECHNOLOGY FOR SMARTER LEARNING</title>
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="author" content="UNITECH HUB" />
+  <link rel="canonical" href="https://emmanuelemmanueletim.github.io/unitechhub/" />
+  <link rel="icon" type="image/png" href="assets/images/unit.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="UNITECH HUB" />
+  <meta property="og:title" content="UNITECH HUB | Digital Skills, EdTech &amp; IT Solutions" />
+  <meta property="og:description" content="UNITECH HUB builds digital solutions, develops practical skills and creates opportunities through technology, education and innovation." />
+  <meta property="og:url" content="https://emmanuelemmanueletim.github.io/unitechhub/" />
+  <meta property="og:image" content="https://emmanuelemmanueletim.github.io/unitechhub/assets/images/unitech_logo.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="UNITECH HUB | Digital Skills, EdTech &amp; IT Solutions" />
+  <meta name="twitter:description" content="Digital products, technology education and practical skills for opportunity." />
+  <meta name="twitter:image" content="https://emmanuelemmanueletim.github.io/unitechhub/assets/images/unitech_logo.png" />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "UNITECH HUB",
+      "url": "https://emmanuelemmanueletim.github.io/unitechhub/",
+      "logo": "https://emmanuelemmanueletim.github.io/unitechhub/assets/images/unitech_logo.png",
+      "email": "unitechhubacademy@gmail.com",
+      "description": "A technology organisation building digital solutions, practical skills and opportunities through education and innovation."
+    }
+  </script>
+  <meta name="description" content="UNITECH HUB – Building digital solutions, developing practical skills, and creating opportunities through technology, education and innovation." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root, [data-theme="light"] {
+      --blue: #012D5A;
+      --blue-dark: #001a36;
+      --orange: #F76A0E;
+      --orange-light: #ff8a3d;
+      --bg: #ffffff;
+      --bg-alt: #f4f7fb;
+      --bg-card: #ffffff;
+      --text: #012D5A;
+      --text-muted: #3d4f66;
+      --border: rgba(1, 45, 90, 0.1);
+      --shadow: 0 16px 48px rgba(1, 45, 90, 0.1);
+      --shadow-lg: 0 28px 70px rgba(1, 45, 90, 0.15);
+      --nav-bg: rgba(255, 255, 255, 0.96);
+      --nav-text: #012D5A;
+      --hero-overlay: linear-gradient(135deg, rgba(1, 45, 90, 0.88) 0%, rgba(1, 45, 90, 0.75) 55%, rgba(247, 106, 14, 0.55) 100%);
+      --section-overlay-light: rgba(247, 249, 252, 0.88);
+      --section-overlay-dark: rgba(17, 27, 46, 0.88);
+      --impact-overlay: linear-gradient(135deg, rgba(1, 45, 90, 0.88) 0%, rgba(1, 45, 90, 0.8) 50%, rgba(247, 106, 14, 0.7) 100%);
+      --cta-overlay: linear-gradient(135deg, rgba(1, 45, 90, 0.88) 0%, rgba(1, 45, 90, 0.82) 100%);
+      --radius: 20px;
+      --radius-sm: 12px;
+    }
+
+    [data-theme="dark"] {
+      --blue: #7eb6f0;
+      --blue-dark: #060d18;
+      --orange: #ff8a3d;
+      --orange-light: #ffb347;
+      --bg: #0b1220;
+      --bg-alt: #111b2e;
+      --bg-card: #162033;
+      --text: #e8f0fa;
+      --text-muted: #a0b4cc;
+      --border: rgba(255, 255, 255, 0.1);
+      --shadow: 0 16px 48px rgba(0, 0, 0, 0.4);
+      --shadow-lg: 0 28px 70px rgba(0, 0, 0, 0.5);
+      --nav-bg: rgba(11, 18, 32, 0.96);
+      --nav-text: #e8f0fa;
+      --hero-overlay: linear-gradient(135deg, rgba(8, 15, 28, 0.9) 0%, rgba(12, 25, 45, 0.85) 55%, rgba(120, 50, 10, 0.65) 100%);
+      --section-overlay-light: rgba(17, 27, 46, 0.88);
+      --section-overlay-dark: rgba(17, 27, 46, 0.88);
+      --impact-overlay: linear-gradient(135deg, rgba(8, 15, 28, 0.9) 0%, rgba(12, 25, 45, 0.85) 50%, rgba(140, 55, 10, 0.75) 100%);
+      --cta-overlay: linear-gradient(135deg, rgba(8, 15, 28, 0.9) 0%, rgba(12, 25, 45, 0.88) 100%);
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.65;
+      overflow-x: hidden;
+      transition: background 0.35s ease, color 0.35s ease;
+    }
+    h1, h2, h3, h4 {
+      font-family: 'Outfit', 'Inter', sans-serif;
+      font-weight: 800;
+      line-height: 1.2;
+      color: var(--text);
+    }
+    img { max-width: 100%; height: auto; display: block; }
+    a { text-decoration: none; color: inherit; }
+    .container { width: min(1140px, 92%); margin: 0 auto; }
+
+    /* NAVBAR */
+    .navbar {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+      padding: 16px 0; transition: all 0.35s ease; background: transparent;
+    }
+    .navbar.scrolled {
+      background: var(--nav-bg);
+      backdrop-filter: blur(18px);
+      box-shadow: 0 4px 28px rgba(0,0,0,0.12);
+      padding: 11px 0;
+    }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+    .logo-link { display: flex; align-items: center; gap: 12px; flex-shrink: 0; }
+    .logo-link img { height: 58px; width: auto; transition: transform 0.3s ease; }
+    .logo-link:hover img { transform: scale(1.05); }
+    .logo-text {
+      font-family: 'Outfit', sans-serif; font-weight: 800; font-size: 1.2rem;
+      color: #ffffff; letter-spacing: -0.02em; text-shadow: 0 1px 4px rgba(0,0,0,0.3);
+    }
+    .navbar.scrolled .logo-text { color: var(--nav-text); text-shadow: none; }
+    .logo-text span { color: #ffb347; }
+    .navbar.scrolled .logo-text span { color: var(--orange); }
+
+    .nav-links { display: flex; align-items: center; gap: 26px; list-style: none; }
+    .nav-links a {
+      font-weight: 700; font-size: 0.95rem; color: #ffffff;
+      position: relative; transition: color 0.25s; letter-spacing: 0.01em;
+      text-shadow: 0 1px 4px rgba(0,0,0,0.35);
+    }
+    .navbar.scrolled .nav-links a { color: var(--nav-text); text-shadow: none; }
+    .nav-links a::after {
+      content: ''; position: absolute; bottom: -5px; left: 0; width: 0; height: 2.5px;
+      background: var(--orange); transition: width 0.3s ease; border-radius: 2px;
+    }
+    .nav-links a:hover { color: #ffb347; }
+    .navbar.scrolled .nav-links a:hover { color: var(--orange); }
+    .nav-links a:hover::after { width: 100%; }
+
+    .nav-cta {
+      background: linear-gradient(135deg, #F76A0E, #ff8a3d);
+      color: #ffffff !important; padding: 10px 22px; border-radius: 50px;
+      font-weight: 700; box-shadow: 0 8px 24px rgba(247, 106, 14, 0.45);
+      transition: transform 0.25s, box-shadow 0.25s; text-shadow: none !important;
+    }
+    .nav-cta::after { display: none !important; }
+    .nav-cta:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 30px rgba(247, 106, 14, 0.55);
+      color: #ffffff !important;
+    }
+
+    .nav-actions { display: flex; align-items: center; gap: 12px; }
+    .theme-toggle {
+      width: 42px; height: 42px; border-radius: 50%;
+      background: rgba(255,255,255,0.18); border: 2px solid rgba(255,255,255,0.4);
+      display: flex; align-items: center; justify-content: center;
+      cursor: pointer; transition: all 0.3s; color: #fff;
+    }
+    .navbar.scrolled .theme-toggle {
+      background: var(--bg-alt); border-color: var(--border); color: var(--text);
+    }
+    .theme-toggle:hover { transform: scale(1.08); }
+    .theme-toggle svg { width: 20px; height: 20px; fill: currentColor; }
+    .theme-toggle .sun { display: none; }
+    [data-theme="dark"] .theme-toggle .moon { display: none; }
+    [data-theme="dark"] .theme-toggle .sun { display: block; }
+
+    .menu-toggle {
+      display: none; flex-direction: column; gap: 5px; cursor: pointer;
+      background: none; border: none; padding: 6px;
+    }
+    .menu-toggle span {
+      width: 24px; height: 2.5px; background: #fff; border-radius: 2px; transition: 0.3s;
+    }
+    .navbar.scrolled .menu-toggle span { background: var(--text); }
+
+    /* HERO */
+    .hero {
+      min-height: 100vh; display: flex; align-items: center; position: relative;
+      padding: 130px 0 90px; overflow: hidden;
+      background: var(--hero-overlay),
+        url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
+    }
+    .hero-grid {
+      display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 50px;
+      align-items: center; position: relative; z-index: 2;
+    }
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(255,255,255,0.2); backdrop-filter: blur(8px);
+      color: #ffffff; font-size: 0.88rem; font-weight: 700;
+      padding: 9px 18px; border-radius: 50px; margin-bottom: 22px;
+      border: 1px solid rgba(255,255,255,0.35); letter-spacing: 0.03em;
+    }
+    .hero-badge::before {
+      content: ''; width: 8px; height: 8px; background: #ffb347;
+      border-radius: 50%; animation: pulse 2s infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.5; transform: scale(1.3); }
+    }
+    .hero h1 {
+      font-size: clamp(2.9rem, 5.6vw, 4.4rem); font-weight: 800;
+      letter-spacing: -0.03em; margin-bottom: 18px; color: #ffffff;
+      text-shadow: 0 4px 24px rgba(0,0,0,0.4);
+    }
+    .hero h1 .highlight {
+      background: linear-gradient(135deg, #ffc56e, #ff8a3d);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+    }
+    .hero-3d { perspective: 800px; display: inline-block; }
+    .hero-3d span {
+      display: inline-block; transform-style: preserve-3d;
+      text-shadow: 1px 1px 0 rgba(0,0,0,0.25), 2px 2px 0 rgba(0,0,0,0.2), 3px 3px 10px rgba(0,0,0,0.3);
+      transition: transform 0.3s ease;
+    }
+    .hero-3d:hover span { transform: rotateX(6deg) rotateY(-3deg) translateZ(8px); }
+    .hero-tagline {
+      font-size: 1.3rem; font-weight: 700; color: #ffffff;
+      margin-bottom: 14px; max-width: 520px; text-shadow: 0 2px 10px rgba(0,0,0,0.3);
+    }
+    .hero-desc {
+      font-size: 1.08rem; font-weight: 500; color: rgba(255,255,255,0.95);
+      max-width: 530px; margin-bottom: 36px; text-shadow: 0 1px 6px rgba(0,0,0,0.25);
+    }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 16px; margin-bottom: 48px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 10px;
+      padding: 15px 30px; border-radius: 50px; font-weight: 700; font-size: 1rem;
+      transition: all 0.3s ease; cursor: pointer; border: none;
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, #F76A0E, #ff8a3d);
+      color: #ffffff; box-shadow: 0 12px 32px rgba(247, 106, 14, 0.5);
+    }
+    .btn-primary:hover {
+      transform: translateY(-3px); box-shadow: 0 18px 42px rgba(247, 106, 14, 0.6);
+    }
+    .btn-secondary {
+      background: rgba(255,255,255,0.18); color: #ffffff; font-weight: 700;
+      border: 2px solid rgba(255,255,255,0.5); backdrop-filter: blur(6px);
+    }
+    .btn-secondary:hover {
+      background: rgba(255,255,255,0.28); border-color: #fff; transform: translateY(-2px);
+    }
+    .hero-stats { display: flex; gap: 36px; flex-wrap: wrap; }
+    .stat { display: flex; flex-direction: column; }
+    .stat-num {
+      font-family: 'Outfit', sans-serif; font-size: 1.85rem; font-weight: 800; color: #ffffff;
+      text-shadow: 0 2px 8px rgba(0,0,0,0.3);
+    }
+    .stat-label { font-size: 0.88rem; color: rgba(255,255,255,0.9); font-weight: 600; }
+
+    .hero-visual { position: relative; display: flex; justify-content: center; align-items: center; }
+    .logo-3d-wrapper {
+      position: relative; width: 100%; max-width: 520px; aspect-ratio: 1.65; perspective: 1200px;
+    }
+    .logo-3d {
+      width: 100%; height: 100%; position: relative; transform-style: preserve-3d;
+      animation: logoFloat 8s ease-in-out infinite;
+      filter: drop-shadow(0 30px 50px rgba(0,0,0,0.4));
+    }
+    .logo-3d img { width: 100%; height: auto; transform: translateZ(40px); }
+    @keyframes logoFloat {
+      0%, 100% { transform: rotateY(-10deg) rotateX(5deg) translateY(0); }
+      50% { transform: rotateY(10deg) rotateX(-3deg) translateY(-20px); }
+    }
+    .logo-glow {
+      position: absolute; inset: -25%;
+      background: radial-gradient(circle, rgba(247, 106, 14, 0.4) 0%, transparent 65%);
+      animation: glowPulse 4s ease-in-out infinite; z-index: -1;
+    }
+    @keyframes glowPulse {
+      0%, 100% { opacity: 0.7; transform: scale(1); }
+      50% { opacity: 1; transform: scale(1.12); }
+    }
+
+    /* SECTIONS */
+    section { padding: 100px 0; position: relative; }
+    .section-label {
+      display: inline-block; font-size: 0.82rem; font-weight: 800;
+      letter-spacing: 0.14em; text-transform: uppercase; color: var(--orange); margin-bottom: 12px;
+    }
+    .section-title {
+      font-size: clamp(2.1rem, 4vw, 2.9rem); margin-bottom: 16px; font-weight: 800;
+    }
+    .section-subtitle {
+      font-size: 1.12rem; font-weight: 600; color: var(--text-muted);
+      max-width: 640px; margin-bottom: 48px;
+    }
+    .fade-up {
+      opacity: 0; transform: translateY(36px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+    .fade-up.visible { opacity: 1; transform: translateY(0); }
+
+    /* ABOUT */
+    .about { background: var(--bg); }
+    .about-grid {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center;
+    }
+    .about-content p {
+      color: var(--text-muted); margin-bottom: 18px; font-size: 1.06rem; font-weight: 500;
+    }
+    .about-content p strong { color: var(--text); font-weight: 700; }
+    .about-card {
+      background: linear-gradient(145deg, #012D5A 0%, #0a3d6e 100%);
+      color: #ffffff; border-radius: var(--radius); padding: 42px;
+      box-shadow: var(--shadow-lg); position: relative; overflow: hidden;
+    }
+    [data-theme="dark"] .about-card {
+      background: linear-gradient(145deg, #1a3a5c 0%, #0f2744 100%);
+    }
+    .about-card::before {
+      content: ''; position: absolute; top: -50%; right: -30%; width: 280px; height: 280px;
+      background: radial-gradient(circle, rgba(247, 106, 14, 0.3) 0%, transparent 70%);
+      border-radius: 50%;
+    }
+    .about-card h3 { font-size: 1.5rem; margin-bottom: 22px; position: relative; color: #fff; font-weight: 800; }
+    .about-card ul { list-style: none; position: relative; }
+    .about-card li {
+      padding: 11px 0; padding-left: 28px; position: relative;
+      font-size: 1rem; font-weight: 600; color: rgba(255,255,255,0.95);
+    }
+    .about-card li::before {
+      content: ''; position: absolute; left: 0; top: 18px;
+      width: 10px; height: 10px; background: #ff8a3d; border-radius: 50%;
+    }
+
+    /* VISION - with visible background image */
+    .vision-mission {
+      position: relative;
+      background: url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+    }
+    .vision-mission::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: var(--section-overlay-light);
+      z-index: 0;
+    }
+    [data-theme="dark"] .vision-mission::before {
+      background: var(--section-overlay-dark);
+    }
+    .vision-mission .container { position: relative; z-index: 1; }
+    .vm-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+    .vm-card {
+      background: var(--bg-card); border-radius: var(--radius); padding: 40px 36px;
+      box-shadow: var(--shadow); border: 1px solid var(--border);
+      transition: transform 0.35s ease, box-shadow 0.35s ease; position: relative; overflow: hidden;
+    }
+    .vm-card:hover { transform: translateY(-8px); box-shadow: var(--shadow-lg); }
+    .vm-card::after {
+      content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 4px;
+      background: linear-gradient(90deg, var(--orange), var(--orange-light));
+      transform: scaleX(0); transform-origin: left; transition: transform 0.4s ease;
+    }
+    .vm-card:hover::after { transform: scaleX(1); }
+    .vm-icon {
+      width: 56px; height: 56px; border-radius: 16px;
+      display: flex; align-items: center; justify-content: center; margin-bottom: 22px;
+      background: linear-gradient(135deg, rgba(247, 106, 14, 0.15), rgba(247, 106, 14, 0.06));
+    }
+    .vm-icon svg {
+      width: 28px; height: 28px; stroke: var(--orange); fill: none;
+      stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round;
+    }
+    .vm-card h3 { font-size: 1.45rem; margin-bottom: 14px; font-weight: 800; }
+    .vm-card p { color: var(--text-muted); font-size: 1.05rem; font-weight: 500; }
+
+    /* VALUES */
+    .values { background: var(--bg); }
+    .values-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .value-card {
+      background: var(--bg-alt); border-radius: var(--radius-sm); padding: 32px 26px;
+      transition: all 0.35s ease; border: 1px solid transparent;
+    }
+    .value-card:hover {
+      background: var(--bg-card); border-color: rgba(247, 106, 14, 0.25);
+      box-shadow: var(--shadow); transform: translateY(-6px);
+    }
+    .value-num {
+      font-family: 'Outfit', sans-serif; font-size: 2.4rem; font-weight: 800;
+      color: rgba(247, 106, 14, 0.28); line-height: 1; margin-bottom: 12px;
+    }
+    .value-card h4 { font-size: 1.22rem; margin-bottom: 10px; font-weight: 800; }
+    .value-card p { font-size: 0.98rem; color: var(--text-muted); font-weight: 500; }
+
+    /* DIVISIONS - with visible background image */
+    .divisions {
+      position: relative;
+      background: url('https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+    }
+    .divisions::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: var(--section-overlay-light);
+      z-index: 0;
+    }
+    [data-theme="dark"] .divisions::before {
+      background: var(--section-overlay-dark);
+    }
+    .divisions .container { position: relative; z-index: 1; }
+    .div-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 26px; }
+    .div-card {
+      background: var(--bg-card); border-radius: var(--radius); padding: 36px;
+      box-shadow: var(--shadow); border: 1px solid var(--border);
+      transition: all 0.4s ease; display: flex; flex-direction: column; gap: 14px;
+      position: relative; overflow: hidden;
+    }
+    .div-card:hover { transform: translateY(-8px); box-shadow: var(--shadow-lg); }
+    .div-card::before {
+      content: ''; position: absolute; top: 0; left: 0; width: 5px; height: 100%;
+      background: linear-gradient(180deg, var(--orange), #012D5A);
+      opacity: 0; transition: opacity 0.3s;
+    }
+    .div-card:hover::before { opacity: 1; }
+    .div-header { display: flex; align-items: center; gap: 16px; }
+    .div-logo {
+      width: 52px; height: 52px; border-radius: 14px;
+      background: linear-gradient(135deg, #012D5A, #0a3d6e);
+      display: flex; align-items: center; justify-content: center; flex-shrink: 0; overflow: hidden;
+    }
+    .div-logo img { width: 70%; height: auto; filter: brightness(0) invert(1); opacity: 0.95; }
+    .div-card h3 { font-size: 1.28rem; font-weight: 800; }
+    .div-card p { color: var(--text-muted); font-size: 1rem; font-weight: 500; flex-grow: 1; }
+    .div-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+    .div-tag {
+      font-size: 0.8rem; font-weight: 700; padding: 5px 13px; border-radius: 50px;
+      background: rgba(247, 106, 14, 0.12); color: var(--orange);
+    }
+
+    /* OBJECTIVES */
+    .objectives { background: var(--bg); }
+    .obj-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .obj-item {
+      display: flex; gap: 16px; align-items: flex-start;
+      background: var(--bg-alt); border-radius: 14px; padding: 20px 22px;
+      transition: all 0.3s ease; border: 1px solid transparent;
+    }
+    .obj-item:hover {
+      background: var(--bg-card); border-color: rgba(247, 106, 14, 0.2);
+      box-shadow: var(--shadow); transform: translateY(-3px);
+    }
+    .obj-num {
+      font-family: 'Outfit', sans-serif; font-weight: 800; font-size: 1.15rem;
+      color: var(--orange); min-width: 34px;
+    }
+    .obj-item p { font-size: 0.98rem; color: var(--text-muted); margin: 0; font-weight: 500; }
+
+    /* IMPACT */
+    .impact {
+      color: #ffffff;
+      background: var(--impact-overlay),
+        url('https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+    }
+    .impact .section-label { color: #ffb347; }
+    .impact .section-title { color: #ffffff; }
+    .impact .section-subtitle { color: rgba(255,255,255,0.9); font-weight: 600; }
+    .impact-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; position: relative; z-index: 2;
+    }
+    .impact-item {
+      background: rgba(255,255,255,0.12); backdrop-filter: blur(14px);
+      border: 1px solid rgba(255,255,255,0.2); border-radius: var(--radius-sm);
+      padding: 32px 26px; transition: background 0.3s, transform 0.3s;
+    }
+    .impact-item:hover { background: rgba(255,255,255,0.18); transform: translateY(-5px); }
+    .impact-item h4 { font-size: 1.2rem; margin-bottom: 12px; color: #ffffff; font-weight: 800; }
+    .impact-item p { font-size: 0.98rem; color: rgba(255,255,255,0.92); font-weight: 500; }
+
+    /* CTA */
+    .cta {
+      background: var(--cta-overlay),
+        url('https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      padding: 110px 0;
+    }
+    .cta-box { text-align: center; color: #ffffff; position: relative; z-index: 2; }
+    .cta-box h2 {
+      font-size: clamp(2rem, 3.8vw, 2.8rem); margin-bottom: 18px; font-weight: 800;
+      text-shadow: 0 4px 20px rgba(0,0,0,0.35); color: #ffffff;
+    }
+    .cta-box p {
+      font-size: 1.15rem; font-weight: 600; color: rgba(255,255,255,0.95);
+      max-width: 560px; margin: 0 auto 36px; line-height: 1.7;
+    }
+    .cta-actions { display: flex; justify-content: center; gap: 16px; flex-wrap: wrap; }
+    .btn-white {
+      background: #ffffff; color: #012D5A; font-weight: 700;
+      box-shadow: 0 12px 32px rgba(0,0,0,0.25);
+    }
+    .btn-white:hover {
+      transform: translateY(-3px); box-shadow: 0 18px 42px rgba(0,0,0,0.3);
+    }
+    .btn-outline-white {
+      background: transparent; color: #ffffff; font-weight: 700;
+      border: 2px solid rgba(255,255,255,0.6);
+    }
+    .btn-outline-white:hover {
+      border-color: #fff; background: rgba(255,255,255,0.15); transform: translateY(-2px);
+    }
+
+    /* EXPLORE PAGES */
+    .explore-pages { background: var(--bg-alt); }
+    .explore-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 26px; }
+    .explore-card {
+      background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 38px; box-shadow: var(--shadow); display: flex; flex-direction: column; align-items: flex-start;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .explore-card:hover { transform: translateY(-7px); box-shadow: var(--shadow-lg); }
+    .explore-card h3 { font-size: 1.5rem; margin-bottom: 12px; }
+    .explore-card p { color: var(--text-muted); font-weight: 500; margin-bottom: 24px; }
+    .explore-card .btn { margin-top: auto; }
+
+    /* FOOTER */
+    footer {
+      background: #001a36; color: rgba(255,255,255,0.88); padding: 60px 0 30px;
+    }
+    [data-theme="dark"] footer { background: #060d18; }
+    .footer-grid {
+      display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 48px; margin-bottom: 48px;
+    }
+    .footer-brand img {
+      height: 50px; margin-bottom: 16px; filter: brightness(0) invert(1);
+    }
+    .footer-brand p { font-size: 0.98rem; font-weight: 500; line-height: 1.7; max-width: 320px; }
+    .footer-col h4 {
+      color: #ffffff; font-size: 1.05rem; margin-bottom: 18px; font-weight: 800; letter-spacing: 0.02em;
+    }
+    .footer-col ul { list-style: none; }
+    .footer-col li { margin-bottom: 11px; }
+    .footer-col a { font-size: 0.95rem; font-weight: 600; transition: color 0.25s; }
+    .footer-col a:hover { color: #ff8a3d; }
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,0.12); padding-top: 24px;
+      display: flex; justify-content: space-between; align-items: center;
+      flex-wrap: wrap; gap: 12px; font-size: 0.9rem; font-weight: 500;
+    }
+    .footer-tagline { color: #ff8a3d; font-weight: 700; }
+
+    /* RESPONSIVE */
+    @media (max-width: 980px) {
+      .hero-grid { grid-template-columns: 1fr; text-align: center; gap: 48px; }
+      .hero-tagline, .hero-desc { margin-left: auto; margin-right: auto; }
+      .hero-actions, .hero-stats { justify-content: center; }
+      .hero-visual { order: -1; }
+      .logo-3d-wrapper { max-width: 390px; margin: 0 auto; }
+      .about-grid, .vm-grid, .div-grid, .obj-grid, .explore-grid { grid-template-columns: 1fr; }
+      .values-grid { grid-template-columns: 1fr 1fr; }
+      .impact-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 720px) {
+      .nav-links {
+        display: none; position: absolute; top: 100%; left: 0; right: 0;
+        background: var(--bg-card); flex-direction: column; padding: 24px; gap: 18px;
+        box-shadow: 0 20px 40px rgba(0,0,0,0.15); border-radius: 0 0 16px 16px;
+      }
+      .nav-links.open { display: flex; }
+      .nav-links a { color: var(--text) !important; text-shadow: none !important; font-weight: 700; }
+      .menu-toggle { display: flex; }
+      .values-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; gap: 32px; }
+      .hero { padding-top: 110px; }
+      section { padding: 70px 0; }
+      .cta { padding: 80px 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="logo-link">
+        <img src="/assets/images/unit.png" alt="UNITECH HUB Logo" />
+        <span class="logo-text">UNITECH <span>HUB</span></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#vision">Vision</a></li>
+        <li><a href="#values">Values</a></li>
+        <li><a href="#divisions">Divisions</a></li>
+        <li><a href="#objectives">Objectives</a></li>
+        <li><a href="#impact">Impact</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="founder-statement.html">Founder</a></li>
+        <li><a href="#contact" class="nav-cta">Get Involved</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+          <svg class="moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+        </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="hero-badge">Technology for Smarter Learning</div>
+        <h1>
+          <span class="hero-3d"><span>UNITECH</span></span>
+          <span class="highlight"> HUB</span>
+        </h1>
+        <p class="hero-tagline">Building Digital Solutions. Developing Practical Skills. Creating Opportunities.</p>
+        <p class="hero-desc">
+          We develop innovative digital products, deliver technology solutions, and equip individuals — especially young people — with practical digital skills that open doors.
+        </p>
+        <div class="hero-actions">
+          <a href="#divisions" class="btn btn-primary">Explore Our Work</a>
+          <a href="#contact" class="btn btn-secondary">Partner With Us</a>
+          <a href="gallery.html" class="btn btn-secondary">View Gallery</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-num">4</span>
+            <span class="stat-label">Core Divisions</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">10+</span>
+            <span class="stat-label">Key Objectives</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">2027</span>
+            <span class="stat-label">Strategic Horizon</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="logo-3d-wrapper">
+          <div class="logo-glow"></div>
+          <div class="logo-3d">
+            <img src="/assets/images/unit.png" alt="UNITECH HUB 3D Logo" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-content fade-up">
+          <span class="section-label">Who We Are</span>
+          <h2 class="section-title">Technology that transforms lives</h2>
+          <p>
+            <strong>UNITECH HUB</strong> is a technology company established to develop innovative digital products, provide technology solutions, and equip individuals with practical digital skills.
+          </p>
+          <p>
+            We focus on identifying real-world problems and addressing them through technology, innovation, education and collaboration. Beyond products and services, we are committed to making technology and digital knowledge more accessible — particularly to young people who may not yet have adequate exposure to the opportunities available in the digital world.
+          </p>
+          <p>
+            We believe technology should not only create commercial value, but also create opportunities, empower individuals, and contribute meaningfully to society.
+          </p>
+        </div>
+        <div class="about-card fade-up">
+          <h3>Our Approach</h3>
+          <ul>
+            <li>Technological innovation & product development</li>
+            <li>Practical education & skills training</li>
+            <li>Research and experimentation</li>
+            <li>Community engagement & outreach</li>
+            <li>Collaboration across institutions</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="vision-mission" id="vision">
+    <div class="container">
+      <div class="fade-up" style="text-align: center; margin-bottom: 48px;">
+        <span class="section-label">Purpose</span>
+        <h2 class="section-title">Vision & Mission</h2>
+        <p class="section-subtitle" style="margin-left: auto; margin-right: auto;">
+          Guiding principles that shape every product, programme and partnership we build.
+        </p>
+      </div>
+      <div class="vm-grid">
+        <div class="vm-card fade-up">
+          <div class="vm-icon">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/><path d="M2 12h20"/></svg>
+          </div>
+          <h3>Vision</h3>
+          <p>
+            To become a leading technology and innovation organisation that transforms lives, empowers communities and drives technological advancement through innovation, education and collaboration.
+          </p>
+        </div>
+        <div class="vm-card fade-up">
+          <div class="vm-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+          </div>
+          <h3>Mission</h3>
+          <p>
+            To develop practical technological solutions, provide accessible technology education and create opportunities for individuals to participate meaningfully in the digital world.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="values" id="values">
+    <div class="container">
+      <div class="fade-up">
+        <span class="section-label">What Guides Us</span>
+        <h2 class="section-title">Core Values</h2>
+        <p class="section-subtitle">
+          The principles that define how we work, build and grow together.
+        </p>
+      </div>
+      <div class="values-grid">
+        <div class="value-card fade-up">
+          <div class="value-num">01</div>
+          <h4>Innovation</h4>
+          <p>We explore new ideas, embrace emerging technologies and develop solutions to real-world problems.</p>
+        </div>
+        <div class="value-card fade-up">
+          <div class="value-num">02</div>
+          <h4>Accessibility</h4>
+          <p>Access to technology, knowledge and opportunities should never be limited by background or circumstances.</p>
+        </div>
+        <div class="value-card fade-up">
+          <div class="value-num">03</div>
+          <h4>Impact</h4>
+          <p>We measure success not only by the products we develop, but by the lives we touch and the opportunities we create.</p>
+        </div>
+        <div class="value-card fade-up">
+          <div class="value-num">04</div>
+          <h4>Collaboration</h4>
+          <p>We believe in working together, sharing knowledge and building an environment where everyone can contribute and grow.</p>
+        </div>
+        <div class="value-card fade-up">
+          <div class="value-num">05</div>
+          <h4>Integrity</h4>
+          <p>We uphold honesty, accountability, transparency and professionalism in all our activities.</p>
+        </div>
+        <div class="value-card fade-up">
+          <div class="value-num">06</div>
+          <h4>Continuous Learning</h4>
+          <p>We encourage personal development, knowledge sharing and the continuous acquisition of relevant skills.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="divisions" id="divisions">
+    <div class="container">
+      <div class="fade-up">
+        <span class="section-label">What We Do</span>
+        <h2 class="section-title">Our Divisions</h2>
+        <p class="section-subtitle">
+          Four focused pillars working collaboratively to deliver products, services, education and innovation.
+        </p>
+      </div>
+      <div class="div-grid">
+        <div class="div-card fade-up">
+          <div class="div-header">
+            <div class="div-logo"><img src="/assets/images/unit.png" alt="" /></div>
+            <h3>Digital Product Development</h3>
+          </div>
+          <p>
+            Research, planning, design, development, testing, deployment and maintenance of digital products that solve real problems and deliver practical value.
+          </p>
+          <div class="div-tags">
+            <span class="div-tag">Web Apps</span>
+            <span class="div-tag">Mobile Apps</span>
+            <span class="div-tag">AI Products</span>
+            <span class="div-tag">EdTech</span>
+            <span class="div-tag">Business Systems</span>
+          </div>
+        </div>
+        <div class="div-card fade-up">
+          <div class="div-header">
+            <div class="div-logo"><img src="/assets/images/unit.png" alt="" /></div>
+            <h3>IT Solutions & Services</h3>
+          </div>
+          <p>
+            Technology-related services and digital solutions that help individuals, businesses and institutions adopt, implement and utilise technology effectively.
+          </p>
+          <div class="div-tags">
+            <span class="div-tag">Website Design</span>
+            <span class="div-tag">IT Support</span>
+            <span class="div-tag">Automation</span>
+            <span class="div-tag">Consultancy</span>
+            <span class="div-tag">Digitalisation</span>
+          </div>
+        </div>
+        <div class="div-card fade-up">
+          <div class="div-header">
+            <div class="div-logo"><img src="/assets/images/unit.png" alt="" /></div>
+            <h3>Technology Education & Skills</h3>
+          </div>
+          <p>
+            Training programmes, workshops, school outreach and educational activities that equip learners with relevant digital and technical skills.
+          </p>
+          <div class="div-tags">
+            <span class="div-tag">Programming</span>
+            <span class="div-tag">Web & Mobile</span>
+            <span class="div-tag">UI/UX</span>
+            <span class="div-tag">AI & Emerging Tech</span>
+            <span class="div-tag">School Outreach</span>
+          </div>
+        </div>
+        <div class="div-card fade-up">
+          <div class="div-header">
+            <div class="div-logo"><img src="/assets/images/unit.png" alt="" /></div>
+            <h3>Research, Innovation & Development</h3>
+          </div>
+          <p>
+            Exploring new ideas, conducting research and developing innovative solutions and prototypes for existing and emerging challenges.
+          </p>
+          <div class="div-tags">
+            <span class="div-tag">R&D</span>
+            <span class="div-tag">AI Research</span>
+            <span class="div-tag">Prototypes</span>
+            <span class="div-tag">Emerging Tech</span>
+            <span class="div-tag">Experimentation</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="objectives" id="objectives">
+    <div class="container">
+      <div class="fade-up">
+        <span class="section-label">What We Aim For</span>
+        <h2 class="section-title">Our Objectives</h2>
+        <p class="section-subtitle">
+          Clear goals that drive every product, programme and partnership we pursue.
+        </p>
+      </div>
+      <div class="obj-grid">
+        <div class="obj-item fade-up"><span class="obj-num">01</span><p>Identify real-world problems and develop innovative digital and technological solutions.</p></div>
+        <div class="obj-item fade-up"><span class="obj-num">02</span><p>Design, develop and maintain digital products that provide value to individuals, businesses and institutions.</p></div>
+        <div class="obj-item fade-up"><span class="obj-num">03</span><p>Provide technology solutions and IT services that support digital transformation and improve efficiency.</p></div>
+        <div class="obj-item fade-up"><span class="obj-num">04</span><p>Promote digital literacy and technology awareness among young people and the wider society.</p></div>
+        <div class="obj-item fade-up"><span class="obj-num">05</span><p>Organise technology training programmes, workshops, bootcamps and skills acquisition initiatives.</p></div>
+        <div class="obj-item fade-up"><span class="obj-num">06</span><p>Collaborate with primary, secondary and tertiary institutions to promote technology education.</p></div>
+        <div class="obj-item fade-up"><span class="obj-num">07</span><p>Encourage research, creativity, experimentation and technological innovation.</p></div>
+        <div class="obj-item fade-up"><span class="obj-num">08</span><p>Create an environment where individuals can acquire practical skills, share knowledge and grow professionally.</p></div>
+        <div class="obj-item fade-up"><span class="obj-num">09</span><p>Establish partnerships with technology professionals, educational institutions and businesses.</p></div>
+        <div class="obj-item fade-up"><span class="obj-num">10</span><p>Contribute to society by creating opportunities and using technology for lasting positive impact.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="impact" id="impact">
+    <div class="container">
+      <div class="fade-up" style="text-align: center; margin-bottom: 48px;">
+        <span class="section-label">Why It Matters</span>
+        <h2 class="section-title">Our Commitment to Social Impact</h2>
+        <p class="section-subtitle" style="margin-left: auto; margin-right: auto;">
+          Technology is a powerful instrument for creating opportunities and improving lives. Our work extends far beyond products and services.
+        </p>
+      </div>
+      <div class="impact-grid">
+        <div class="impact-item fade-up">
+          <h4>Youth Empowerment</h4>
+          <p>Introducing young people to technology and supporting the development of practical digital skills that unlock future opportunities.</p>
+        </div>
+        <div class="impact-item fade-up">
+          <h4>Institutional Collaboration</h4>
+          <p>Partnering with primary schools, secondary schools, tertiary institutions and organisations to expand access to technology education.</p>
+        </div>
+        <div class="impact-item fade-up">
+          <h4>Lasting Change</h4>
+          <p>Building an organisation whose contributions remain meaningful for years to come — developing capable people and solutions that make a difference.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="explore-pages" id="explore">
+    <div class="container">
+      <div class="fade-up" style="text-align: center; margin-bottom: 48px;">
+        <span class="section-label">Discover More</span>
+        <h2 class="section-title">Our Story in Action</h2>
+        <p class="section-subtitle" style="margin-left: auto; margin-right: auto;">
+          See the moments behind our work and hear the vision that continues to guide UNITECH HUB.
+        </p>
+      </div>
+      <div class="explore-grid">
+        <article class="explore-card fade-up">
+          <span class="section-label">Gallery</span>
+          <h3>Explore Our Gallery</h3>
+          <p>Browse a visual collection of our learning, innovation and community-impact journey.</p>
+          <a href="gallery.html" class="btn btn-primary">Open Gallery</a>
+        </article>
+        <article class="explore-card fade-up">
+          <span class="section-label">Leadership</span>
+          <h3>A Statement from Our Founder</h3>
+          <p>Read the purpose, commitment and long-term vision behind UNITECH HUB.</p>
+          <a href="founder-statement.html" class="btn btn-primary">Read Founder Statement</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta" id="contact">
+    <div class="container">
+      <div class="cta-box fade-up">
+        <h2>Ready to build the future with us?</h2>
+        <p>
+          Whether you are a student, educator, professional, institution or organisation — there is a place for you at UNITECH HUB. Let’s create opportunities together.
+        </p>
+        <div class="cta-actions">
+          <a href="mailto:unitechhubacademy@gmail.com" class="btn btn-white">Contact Us</a>
+          <a href="#divisions" class="btn btn-outline-white">Explore Divisions</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="/assets/images/unit.png" alt="UNITECH HUB" />
+          <p>
+            Technology for smarter learning. Building digital solutions, developing practical skills and creating opportunities.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#vision">Vision & Mission</a></li>
+            <li><a href="#values">Core Values</a></li>
+            <li><a href="#divisions">Divisions</a></li>
+            <li><a href="#objectives">Objectives</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="founder-statement.html">Founder Statement</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="#contact">Get Involved</a></li>
+            <li><a href="#impact">Social Impact</a></li>
+            <li><a href="mailto:unitechhubacademy@gmail.com">unitechhubacademy@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026–2027 UNITECH HUB. All rights reserved. RC 9833204</span>
+        <span class="footer-tagline">We are not just building technology. We are building people.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const themeToggle = document.getElementById('themeToggle');
+    const html = document.documentElement;
+    const savedTheme = localStorage.getItem('unitech-theme');
+    if (savedTheme) {
+      html.setAttribute('data-theme', savedTheme);
+    } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+      html.setAttribute('data-theme', 'dark');
+    }
+    themeToggle.addEventListener('click', () => {
+      const current = html.getAttribute('data-theme');
+      const next = current === 'dark' ? 'light' : 'dark';
+      html.setAttribute('data-theme', next);
+      localStorage.setItem('unitech-theme', next);
+    });
+
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 40);
+    });
+
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+    });
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => navLinks.classList.remove('open'));
+    });
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('visible');
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+    document.querySelectorAll('.values-grid, .div-grid, .impact-grid, .vm-grid, .obj-grid').forEach(grid => {
+      grid.querySelectorAll('.fade-up').forEach((child, i) => {
+        child.style.transitionDelay = `${i * 0.07}s`;
+      });
+    });
+  </script>
+</body>
+</html>
